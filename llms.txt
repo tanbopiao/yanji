@@ -1,0 +1,30 @@
+# 燕几（yanji）— sparrow 收编版
+
+> 燕几 — 收编存档与社区延续版 of sparrow-js/sparrow (🎉场景化低代码（LowCode）搭建工作台，实时输出源代码)
+
+## About
+
+- Upstream project: https://github.com/sparrow-js/sparrow
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: MIT (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- docker/
+- docs/
+- packages/
+
+## Key files
+- .gitignore
+- ACKNOWLEDGMENTS.md
+- LICENSE
+- NOTICE
+- README.md
+- llms.txt
+- package.json
